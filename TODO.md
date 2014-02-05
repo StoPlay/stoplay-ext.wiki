@@ -3,4 +3,4 @@
 * Turbik.tv
 * EX.ua
 * Megogo.net
-* ~~ Mixcloud ~~
+* ~~Mixcloud~~
