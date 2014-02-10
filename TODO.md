@@ -4,4 +4,5 @@
 * Turbik.tv
 * EX.ua
 * Megogo.net
+* bandcamp.com
 * ~~Mixcloud~~
