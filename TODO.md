@@ -5,4 +5,6 @@
 * EX.ua
 * Megogo.net
 * bandcamp.com
+* promodj
+* Spotify
 * ~~Mixcloud~~
