@@ -5,6 +5,6 @@
 * EX.ua
 * Megogo.net
 * bandcamp.com
-* promodj
-* Spotify
+* [promodj](../../issues/25)
+* [Spotify](https://github.com/StoPlay/stoplay-ext/issues/24)
 * ~~Mixcloud~~
