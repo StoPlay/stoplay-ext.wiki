@@ -6,5 +6,5 @@
 * Megogo.net
 * bandcamp.com
 * [promodj](../issues/25)
-* [Spotify](../../issues/24)
+* [Spotify](../issues/24)
 * ~~Mixcloud~~
