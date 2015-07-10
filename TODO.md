@@ -5,6 +5,6 @@
 * EX.ua
 * Megogo.net
 * bandcamp.com
-* [promodj](../../issues/25)
+* [promodj](../issues/25)
 * [Spotify](../../issues/24)
 * ~~Mixcloud~~
