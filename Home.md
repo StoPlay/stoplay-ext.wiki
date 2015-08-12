@@ -4,6 +4,9 @@ Welcome to the stoplay-ext wiki!
 ## TODO is [here](TODO)
 
 ## Supported services
+* [Spotify.com](http://spotify.com)
+* [PromoDJ.com](http://promodj.com)
+* [Bandcamp.com](http://bandcamp.com)
 * [vk.com](http://vk.com)
 * [youtube.com](http://youtube.com)
 * [vimeo.com](http://vimeo.com)
