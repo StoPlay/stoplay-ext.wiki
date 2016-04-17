@@ -1,4 +1,5 @@
 ## Service support
+* [Kinogo.co](../issues/49) #49
 * [Kickstarter](../issues/28)
 * [Coub](../issues/29)
 * [Turbik.tv](../issues/30)
