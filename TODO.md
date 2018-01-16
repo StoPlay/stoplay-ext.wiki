@@ -1,6 +1,2 @@
 ## Service support
-* [Kinogo.co](../issues/49)
-* [Coub](../issues/29)
-* [Turbik.tv](../issues/30)
-* [Megogo.net](../issues/32)
-* [Mubert](../issues/51)
+Moved to issues - [service-request label](https://github.com/StoPlay/stoplay-ext/issues?q=is%3Aissue+is%3Aopen+label%3Aservice-request).
