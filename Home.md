@@ -1,5 +1,6 @@
 Welcome to the stoplay-ext wiki!
 
+## [Contribution guideline](Contribution)
 
 ## TODO is [here](TODO)
 
