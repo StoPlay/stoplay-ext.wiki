@@ -27,6 +27,7 @@ Welcome to the stoplay-ext wiki!
 * [slipstreamradio.com](http://slipstreamradio.com)
 * [jazzradio.com](http://jazzradio.com)
 * [tunein.com](http://tunein.com)
+* [di.fm](http://di.fm)
 
 ## Roadmap
 1. ~~Get artist and track name of current song / media element~~ (cancelled)
