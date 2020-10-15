@@ -2,7 +2,10 @@ Welcome to the stoplay-ext wiki!
 
 ## [Contribution guideline](Contribution)
 
-## TODO is [here](TODO)
+## TODO
+See [issues](../issues).
+
+New services request - [service-request label](https://github.com/StoPlay/stoplay-ext/issues?q=is%3Aissue+is%3Aopen+label%3Aservice-request).
 
 ## [Supported services](https://github.com/StoPlay/stoplay-ext/blob/master/README.md)
 
